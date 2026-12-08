@@ -12,7 +12,7 @@
 #include "Function.h"
 
 /************************* ∫Í∂®“Â *************************/
-#define TEAM_ID_STR     "2026812995"
+#define TEAM_ID_STR     ""
 #define APP_START_ADDR  0x08011000
 
 #define RCU_MODIFY_4(__delay)   do{                                     \
@@ -169,7 +169,7 @@ void System_Init(void)
 		{
 				BootFlag_Clear();
 
-				olde_printf(0, 0, "2026812995");
+				olde_printf(0, 0, "");
 				olde_printf(0, 16, "Bootloader");
 				OLED_Refresh();
 

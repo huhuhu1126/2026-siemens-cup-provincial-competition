@@ -12,7 +12,7 @@
 #include "Function.h"
 
 /************************* ∫Í∂®“Â *************************/
-#define TEAM_ID_STR     "2026812995"
+#define TEAM_ID_STR     ""
 #define RCU_MODIFY_4(__delay)   do{                                     \
                                     volatile uint32_t i, reg;           \
                                     if(0 != __delay){                   \
